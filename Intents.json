@@ -1,0 +1,149 @@
+{
+  "intents": [
+    {
+      "tag": "programs_general",
+      "patterns": [
+        "What programs do you offer?",
+        "Which programs are available?",
+        "Tell me about your programs",
+        "Do you have any programs?"
+      ],
+      "responses": [
+        "We offer BS, MS (M.Phil/MS), and PhD programs. Which level are you interested in — BS, MS or PhD, or should I show the full list?"
+      ]
+    },
+    {
+      "tag": "bs_list",
+      "patterns": [
+        "Do you have bachelor's programs?",
+        "Do you offer BS programs?",
+        "Show BS programs",
+        "BS programs"
+      ],
+      "responses": [
+        "Yes — our BS faculties are:\n- Faculty of Computing & Emerging Technologies\n- Faculty of Management Sciences\n- Faculty of Sciences\n- Faculty of Arts, Humanities & Social Sciences\nDo you want sub-courses or admission requirements?",
+        "For sub-courses visit: https://eum.edu.pk/offered-program/?utm_"
+      ]
+    },
+    {
+      "tag": "ms_phd_list",
+      "patterns": [
+        "Do you offer master's programs?",
+        "Do you offer MS programs?",
+        "Do you offer PhD programs?",
+        "Show MS or PhD programs"
+      ],
+      "responses": [
+        "Yes — we offer Master of Science (M.Phil/MS) and Doctor of Philosophy (PhD) programs. Tell me the subject and I can share admission details or deadlines."
+      ]
+    },
+    {
+      "tag": "specific_program",
+      "patterns": [
+        "Do you have Software Engineering?",
+        "Is Software Engineering offered?",
+        "Do you offer Computer Science?",
+        "Do you offer Business Administration?"
+      ],
+      "responses": [
+        "Yes — we offer {program_name}. Do you want admission requirements for this program?",
+        "Sorry, we do not offer {program_name} at the moment. You can check full programs here: https://eum.edu.pk/offered-program/?utm_"
+      ]
+    },
+    {
+      "tag": "study_mode",
+      "patterns": [
+        "Can I study part-time?",
+        "Do you have part-time programs?",
+        "Do you offer online classes?",
+        "Can I study online?",
+        "Do you have weekend classes?",
+        "What are the class schedules?"
+      ],
+      "responses": [
+        "We do not offer part-time or weekend programs. We run two on-campus schedules: morning and evening.",
+        "Online classes are not available; all programs are in-person on campus."
+      ]
+    },
+    {
+      "tag": "admission_criteria",
+      "patterns": [
+        "Show admission criteria",
+        "What are the requirements?",
+        "How to get admission?"
+      ],
+      "responses": [
+        "Admission criteria vary by program. Generally, you'll need academic transcripts, entrance test (if required), and completed application form. Do you want deadlines next?"
+      ]
+    },
+    {
+      "tag": "deadlines",
+      "patterns": [
+        "What are the deadlines?",
+        "Last date to apply",
+        "Admission deadlines"
+      ],
+      "responses": [
+        "Deadlines depend on the program. Please visit our admissions page or I can guide you on how to track them.",
+        "You can check deadlines on: https://eum.edu.pk/admissions/"
+      ]
+    },
+    {
+      "tag": "application_process",
+      "patterns": [
+        "How do I apply?",
+        "Application process",
+        "Steps to apply",
+        "Submit application"
+      ],
+      "responses": [
+        "You can apply via the Emerson University admission website. Add required data and documents, then submit: https://eum.edu.pk/admissions/"
+      ]
+    },
+    {
+      "tag": "scholarships",
+      "patterns": [
+        "Do you offer scholarships?",
+        "Scholarship info",
+        "Are there any scholarships?"
+      ],
+      "responses": [
+        "Yes, we have scholarships. Please contact Ms. Qurat Ul Ain, head of scholarships, she will guide you properly."
+      ]
+    },
+    {
+      "tag": "tracking_status",
+      "patterns": [
+        "How can I track my application?",
+        "Admission status",
+        "Merit list"
+      ],
+      "responses": [
+        "Check our website or Facebook page for merit lists, or visit our administration office."
+      ]
+    },
+    {
+      "tag": "facilities",
+      "patterns": [
+        "What facilities are available?",
+        "Do you have hostel?",
+        "Library, transport?"
+      ],
+      "responses": [
+        "We have hostel facilities for non-local students, transport for local students, and a central library for all students."
+      ]
+    },
+    {
+      "tag": "subcourses_link_request",
+      "patterns": [
+        "Show sub-courses",
+        "List courses in that faculty",
+        "Sub courses for BS",
+        "Where can I see full course list?"
+      ],
+      "responses": [
+        "Visit this link for full sub-course details: https://eum.edu.pk/offered-program/?utm_. You can also ask me for admission requirements for any program."
+      ]
+    }
+  ]
+}
